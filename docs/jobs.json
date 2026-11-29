@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T09:19:16.786166+00:00",
+ "updated": "2026-11-29T09:15:09.688742+00:00",
  "count": 75,
  "jobs": [
   {
@@ -24,7 +24,7 @@
     "backend"
    ],
    "firstSeen": "2026-11-28",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "lv-hevodata-6cbbe304-e065-4711-bf3e-756795d2bc2a",
@@ -367,10 +367,10 @@
   {
    "id": "gh-databricks-8829029002",
    "company": "databricks",
-   "title": "Software Engineer, Infrastructure",
+   "title": "Software Engineer (Infrastructure)",
    "location": "Bengaluru, India",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002",
-   "posted": "2026-11-25",
+   "posted": "2026-11-29",
    "score": 41,
    "fresher": false,
    "years": 0,
@@ -888,11 +888,11 @@
    "isNew": false
   },
   {
-   "id": "gh-zscaler-5123489007",
+   "id": "gh-zscaler-5210010007",
    "company": "zscaler",
    "title": "Escalation Engineer - ZIA/ZPA",
    "location": "Bangalore, IND; Mohali, IND",
-   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5123489007",
+   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5210010007",
    "posted": "2026-11-25",
    "score": 22,
    "fresher": false,
@@ -901,7 +901,7 @@
    "skills": [
     "git"
    ],
-   "firstSeen": "2026-11-17",
+   "firstSeen": "2026-11-16",
    "isNew": false
   },
   {
