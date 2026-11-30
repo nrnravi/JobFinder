@@ -1,31 +1,7 @@
 {
- "updated": "2026-11-29T09:15:09.688742+00:00",
- "count": 75,
+ "updated": "2026-11-30T10:26:52.053350+00:00",
+ "count": 72,
  "jobs": [
-  {
-   "id": "lv-meesho-73db1822-f3de-4f9f-a2b3-944ea0b03702",
-   "company": "meesho",
-   "title": "Software Engineer I - Backend  (Kirana Club)",
-   "location": "Bangalore, Karnataka",
-   "url": "https://jobs.lever.co/meesho/73db1822-f3de-4f9f-a2b3-944ea0b03702",
-   "posted": "2026-11-18",
-   "score": 107,
-   "fresher": true,
-   "years": 1,
-   "bangalore": true,
-   "skills": [
-    "python",
-    "react",
-    "typescript",
-    "node",
-    "sql",
-    "llm",
-    "fullstack",
-    "backend"
-   ],
-   "firstSeen": "2026-11-28",
-   "isNew": false
-  },
   {
    "id": "lv-hevodata-6cbbe304-e065-4711-bf3e-756795d2bc2a",
    "company": "hevodata",
@@ -247,25 +223,6 @@
     "deep learning"
    ],
    "firstSeen": "2026-11-16",
-   "isNew": false
-  },
-  {
-   "id": "lv-fampay-cf014ef0-218a-4041-a238-ff91c7b9a5bc",
-   "company": "fampay",
-   "title": "Backend Engineering Intern",
-   "location": "Bengaluru",
-   "url": "https://jobs.lever.co/fampay/cf014ef0-218a-4041-a238-ff91c7b9a5bc",
-   "posted": "2026-11-26",
-   "score": 53,
-   "fresher": true,
-   "years": 0,
-   "bangalore": true,
-   "skills": [
-    "python",
-    "aws",
-    "backend"
-   ],
-   "firstSeen": "2026-11-26",
    "isNew": false
   },
   {
@@ -627,25 +584,6 @@
    "bangalore": true,
    "skills": [],
    "firstSeen": "2026-11-16",
-   "isNew": false
-  },
-  {
-   "id": "ab-Snowflake-a276eb40-644b-4384-9d9a-bae1c263baa6",
-   "company": "Snowflake",
-   "title": "Forward Deployed Engineer, Frontier Engineering",
-   "location": "IN-Bangalore-MSO",
-   "url": "https://jobs.ashbyhq.com/snowflake/a276eb40-644b-4384-9d9a-bae1c263baa6",
-   "posted": "2026-11-25",
-   "score": 36,
-   "fresher": false,
-   "years": 0,
-   "bangalore": true,
-   "skills": [
-    "python",
-    "sql",
-    "llm"
-   ],
-   "firstSeen": "2026-11-17",
    "isNew": false
   },
   {
