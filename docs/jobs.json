@@ -1,23 +1,26 @@
 {
- "updated": "2026-12-01T17:58:37.808484+00:00",
- "count": 72,
+ "updated": "2026-12-02T23:15:48.573433+00:00",
+ "count": 71,
  "jobs": [
   {
-   "id": "gh-entrupy-4701158007",
-   "company": "entrupy",
-   "title": "MLOps Engineer - Platform",
-   "location": "Bangalore, India",
-   "url": "https://www.entrupy.com/careers/apply/?gh_jid=4701158007",
+   "id": "gh-affirm-8221921003",
+   "company": "affirm",
+   "title": "Software Engineer I, Fullstack (Disputes Platform)",
+   "location": "Remote US",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8221921003",
    "posted": "2026-12-01",
-   "score": 42,
-   "fresher": false,
+   "score": 68,
+   "fresher": true,
    "years": 0,
-   "bangalore": true,
+   "bangalore": false,
    "skills": [
-    "machine learning",
-    "computer vision"
+    "python",
+    "react",
+    "kotlin",
+    "fullstack",
+    "backend"
    ],
-   "firstSeen": "2026-12-01",
+   "firstSeen": "2026-12-02",
    "isNew": true
   },
   {
@@ -151,7 +154,7 @@
    "title": "Workday Extend Developer ",
    "location": "Bengaluru, India",
    "url": "https://www.okta.com/company/careers/opportunity/8195169?gh_jid=8195169",
-   "posted": "2026-11-23",
+   "posted": "2026-12-01",
    "score": 57,
    "fresher": true,
    "years": 0,
@@ -319,12 +322,30 @@
    "isNew": false
   },
   {
+   "id": "gh-entrupy-4701158007",
+   "company": "entrupy",
+   "title": "MLOps Engineer - Platform",
+   "location": "Bangalore, India",
+   "url": "https://www.entrupy.com/careers/apply/?gh_jid=4701158007",
+   "posted": "2026-12-01",
+   "score": 42,
+   "fresher": false,
+   "years": 0,
+   "bangalore": true,
+   "skills": [
+    "machine learning",
+    "computer vision"
+   ],
+   "firstSeen": "2026-12-01",
+   "isNew": false
+  },
+  {
    "id": "gh-mongodb-8143980",
    "company": "mongodb",
    "title": "Application Engineer",
    "location": "Bengaluru",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8143980",
-   "posted": "2026-11-25",
+   "posted": "2026-12-02",
    "score": 42,
    "fresher": false,
    "years": 0,
@@ -364,7 +385,7 @@
    "title": "Technical Services Engineer",
    "location": "Bengaluru",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8007613",
-   "posted": "2026-11-25",
+   "posted": "2026-12-02",
    "score": 41,
    "fresher": true,
    "years": 0,
@@ -594,7 +615,7 @@
    "title": "Systems Engineer, Tech Foundations (Jira cloud)",
    "location": "Remote - Bangalore, India",
    "url": "https://careers.airbnb.com/positions/8312713?gh_jid=8312713",
-   "posted": "2026-11-13",
+   "posted": "2026-12-02",
    "score": 36,
    "fresher": false,
    "years": 0,
@@ -735,7 +756,7 @@
    "title": "Real Estate Analyst",
    "location": "Bengaluru; Gurugram",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8094118",
-   "posted": "2026-11-25",
+   "posted": "2026-12-02",
    "score": 28,
    "fresher": true,
    "years": 0,
@@ -843,11 +864,11 @@
    "isNew": false
   },
   {
-   "id": "gh-zscaler-5210010007",
+   "id": "gh-zscaler-5123489007",
    "company": "zscaler",
    "title": "Escalation Engineer - ZIA/ZPA",
    "location": "Bangalore, IND; Mohali, IND",
-   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5210010007",
+   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5123489007",
    "posted": "2026-11-30",
    "score": 22,
    "fresher": false,
@@ -856,7 +877,7 @@
    "skills": [
     "git"
    ],
-   "firstSeen": "2026-11-16",
+   "firstSeen": "2026-11-17",
    "isNew": false
   },
   {
@@ -865,7 +886,7 @@
    "title": "Software Engineer I, Fullstack (Search)",
    "location": "Remote US",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8017340003",
-   "posted": "2026-11-30",
+   "posted": "2026-12-01",
    "score": 69,
    "fresher": true,
    "years": 0,
@@ -887,7 +908,7 @@
    "title": "Software Engineer I, Backend (Streaming Infra)",
    "location": "Remote US",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8201469003",
-   "posted": "2026-11-30",
+   "posted": "2026-12-01",
    "score": 65,
    "fresher": true,
    "years": 0,
@@ -909,7 +930,7 @@
    "title": "Software Engineer I, Backend (Continuous Delivery)",
    "location": "Remote US",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8181183003",
-   "posted": "2026-11-30",
+   "posted": "2026-12-01",
    "score": 60,
    "fresher": true,
    "years": 0,
@@ -1045,20 +1066,21 @@
    "isNew": false
   },
   {
-   "id": "gh-devrev-6139498004",
-   "company": "devrev",
-   "title": "Solution Engineer : Mumbai",
-   "location": "Mumbai, India",
-   "url": "https://job-boards.greenhouse.io/devrev/jobs/6139498004",
-   "posted": "2026-09-25",
-   "score": 27,
-   "fresher": false,
+   "id": "ab-Snowflake-1af751fb-d53e-43b0-a3bc-6fcc4004cafb",
+   "company": "Snowflake",
+   "title": "Data Engineer",
+   "location": "IN-Pune",
+   "url": "https://jobs.ashbyhq.com/snowflake/1af751fb-d53e-43b0-a3bc-6fcc4004cafb",
+   "posted": "2026-11-23",
+   "score": 28,
+   "fresher": true,
    "years": 0,
    "bangalore": false,
    "skills": [
     "python",
-    "javascript",
-    "typescript"
+    "sql",
+    "llm",
+    "aws"
    ],
    "firstSeen": "2026-11-16",
    "isNew": false
@@ -1157,27 +1179,12 @@
    "isNew": false
   },
   {
-   "id": "gh-devrev-5831999004",
-   "company": "devrev",
-   "title": "Solution Engineer : Delhi",
-   "location": "India Remote",
-   "url": "https://job-boards.greenhouse.io/devrev/jobs/5831999004",
-   "posted": "2026-11-25",
-   "score": 20,
-   "fresher": false,
-   "years": 0,
-   "bangalore": false,
-   "skills": [],
-   "firstSeen": "2026-11-16",
-   "isNew": false
-  },
-  {
    "id": "gh-twilio-8213730",
    "company": "twilio",
    "title": "Personalized Support Engineer",
    "location": "Remote - India",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8213730",
-   "posted": "2026-12-01",
+   "posted": "2026-12-02",
    "score": 20,
    "fresher": false,
    "years": 0,
@@ -1212,7 +1219,7 @@
    "title": "Developer Advocate",
    "location": "Remote, US",
    "url": "https://job-boards.greenhouse.io/yugabyte/jobs/4727959006",
-   "posted": "2026-11-19",
+   "posted": "2026-12-02",
    "score": 18,
    "fresher": false,
    "years": 0,
@@ -1259,21 +1266,6 @@
     "git"
    ],
    "firstSeen": "2026-11-16",
-   "isNew": false
-  },
-  {
-   "id": "gh-affirm-8200669003",
-   "company": "affirm",
-   "title": "Compensation Analyst I",
-   "location": "Remote US",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8200669003",
-   "posted": "2026-11-30",
-   "score": 16,
-   "fresher": true,
-   "years": 0,
-   "bangalore": false,
-   "skills": [],
-   "firstSeen": "2026-11-25",
    "isNew": false
   },
   {
