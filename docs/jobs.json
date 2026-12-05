@@ -1,48 +1,27 @@
 {
- "updated": "2026-12-04T02:27:29.787639+00:00",
- "count": 73,
+ "updated": "2026-12-05T09:40:44.066332+00:00",
+ "count": 69,
  "jobs": [
   {
-   "id": "ab-Sarvam-f46a00ea-a25b-478d-92b9-7a2deb129f5b",
-   "company": "Sarvam",
-   "title": "Backend Engineer - API Team",
-   "location": "Bengaluru",
-   "url": "https://jobs.ashbyhq.com/sarvam/f46a00ea-a25b-478d-92b9-7a2deb129f5b",
-   "posted": "2026-12-03",
-   "score": 63,
-   "fresher": false,
+   "id": "gh-affirm-8222697003",
+   "company": "affirm",
+   "title": "Software Engineer I, Backend",
+   "location": "Remote US",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8222697003",
+   "posted": "2026-12-04",
+   "score": 60,
+   "fresher": true,
    "years": 0,
-   "bangalore": true,
+   "bangalore": false,
    "skills": [
     "python",
-    "fastapi",
-    "django",
-    "flask",
     "sql",
-    "llm",
+    "mysql",
+    "kotlin",
     "aws",
-    "git"
+    "backend"
    ],
-   "firstSeen": "2026-12-04",
-   "isNew": true
-  },
-  {
-   "id": "gh-gitlab-8867649002",
-   "company": "gitlab",
-   "title": "Threat Research Engineer",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8867649002",
-   "posted": "2026-12-03",
-   "score": 45,
-   "fresher": false,
-   "years": 0,
-   "bangalore": true,
-   "skills": [
-    "python",
-    "llm",
-    "git"
-   ],
-   "firstSeen": "2026-12-04",
+   "firstSeen": "2026-12-05",
    "isNew": true
   },
   {
@@ -128,6 +107,30 @@
    "isNew": false
   },
   {
+   "id": "ab-Sarvam-f46a00ea-a25b-478d-92b9-7a2deb129f5b",
+   "company": "Sarvam",
+   "title": "Backend Engineer - API Team",
+   "location": "Bengaluru",
+   "url": "https://jobs.ashbyhq.com/sarvam/f46a00ea-a25b-478d-92b9-7a2deb129f5b",
+   "posted": "2026-12-03",
+   "score": 63,
+   "fresher": false,
+   "years": 0,
+   "bangalore": true,
+   "skills": [
+    "python",
+    "fastapi",
+    "django",
+    "flask",
+    "sql",
+    "llm",
+    "aws",
+    "git"
+   ],
+   "firstSeen": "2026-12-04",
+   "isNew": false
+  },
+  {
    "id": "lv-fampay-bbbbbfd2-1855-4991-82d5-84ef57607c24",
    "company": "fampay",
    "title": "Security Engineer Intern",
@@ -166,27 +169,6 @@
     "sql",
     "llm",
     "git"
-   ],
-   "firstSeen": "2026-11-16",
-   "isNew": false
-  },
-  {
-   "id": "gh-okta-8195169",
-   "company": "okta",
-   "title": "Workday Extend Developer ",
-   "location": "Bengaluru, India",
-   "url": "https://www.okta.com/company/careers/opportunity/8195169?gh_jid=8195169",
-   "posted": "2026-12-03",
-   "score": 57,
-   "fresher": true,
-   "years": 0,
-   "bangalore": true,
-   "skills": [
-    "javascript",
-    "typescript",
-    "rest api",
-    "generative ai",
-    "aws"
    ],
    "firstSeen": "2026-11-16",
    "isNew": false
@@ -293,7 +275,7 @@
    "title": "Demo Engineering Developer",
    "location": "Bengaluru, India",
    "url": "https://www.okta.com/company/careers/opportunity/8377182?gh_jid=8377182",
-   "posted": "2026-12-03",
+   "posted": "2026-12-04",
    "score": 47,
    "fresher": true,
    "years": 0,
@@ -312,7 +294,7 @@
    "title": "AI Tool Admin",
    "location": "Bangalore, India",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8314336&gh_jid=8314336",
-   "posted": "2026-10-27",
+   "posted": "2026-12-05",
    "score": 45,
    "fresher": false,
    "years": 0,
@@ -322,6 +304,25 @@
     "ai engineer"
    ],
    "firstSeen": "2026-11-16",
+   "isNew": false
+  },
+  {
+   "id": "gh-gitlab-8867649002",
+   "company": "gitlab",
+   "title": "Threat Research Engineer",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8867649002",
+   "posted": "2026-12-03",
+   "score": 45,
+   "fresher": false,
+   "years": 0,
+   "bangalore": true,
+   "skills": [
+    "python",
+    "llm",
+    "git"
+   ],
+   "firstSeen": "2026-12-04",
    "isNew": false
   },
   {
@@ -369,7 +370,7 @@
    "title": "Software Engineer (Infrastructure)",
    "location": "Bengaluru, India",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002",
-   "posted": "2026-11-29",
+   "posted": "2026-12-04",
    "score": 41,
    "fresher": false,
    "years": 0,
@@ -432,25 +433,6 @@
    "years": 0,
    "bangalore": true,
    "skills": [],
-   "firstSeen": "2026-11-16",
-   "isNew": false
-  },
-  {
-   "id": "gh-gitlab-8775507002",
-   "company": "gitlab",
-   "title": "Intermediate Backend Engineer, India",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8775507002",
-   "posted": "2026-12-03",
-   "score": 40,
-   "fresher": false,
-   "years": 0,
-   "bangalore": true,
-   "skills": [
-    "git",
-    "backend",
-    "frontend"
-   ],
    "firstSeen": "2026-11-16",
    "isNew": false
   },
@@ -565,7 +547,7 @@
    "title": "AP & Expenses Projects Analyst",
    "location": "Bengaluru, India",
    "url": "https://www.okta.com/company/careers/opportunity/7626222?gh_jid=7626222",
-   "posted": "2026-12-03",
+   "posted": "2026-12-04",
    "score": 36,
    "fresher": false,
    "years": 0,
@@ -790,23 +772,6 @@
    "isNew": false
   },
   {
-   "id": "gh-stripe-8189018",
-   "company": "stripe",
-   "title": "Third Party Risk Analyst",
-   "location": "Bengaluru",
-   "url": "https://stripe.com/jobs/search?gh_jid=8189018",
-   "posted": "2026-11-19",
-   "score": 27,
-   "fresher": true,
-   "years": 0,
-   "bangalore": true,
-   "skills": [
-    "git"
-   ],
-   "firstSeen": "2026-11-16",
-   "isNew": false
-  },
-  {
    "id": "gh-zscaler-5085027007",
    "company": "zscaler",
    "title": "Escalation Engineer - ZTB",
@@ -886,11 +851,11 @@
    "isNew": false
   },
   {
-   "id": "gh-zscaler-5123489007",
+   "id": "gh-zscaler-5210010007",
    "company": "zscaler",
    "title": "Escalation Engineer - ZIA/ZPA",
    "location": "Bangalore, IND; Mohali, IND",
-   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5123489007",
+   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5210010007",
    "posted": "2026-11-30",
    "score": 22,
    "fresher": false,
@@ -899,7 +864,7 @@
    "skills": [
     "git"
    ],
-   "firstSeen": "2026-11-17",
+   "firstSeen": "2026-11-16",
    "isNew": false
   },
   {
@@ -1009,25 +974,6 @@
     "llm"
    ],
    "firstSeen": "2026-11-19",
-   "isNew": false
-  },
-  {
-   "id": "gh-coinbase-7985187",
-   "company": "coinbase",
-   "title": "Machine Learning Engineer",
-   "location": "Remote - India",
-   "url": "https://www.coinbase.com/careers/positions/7985187?gh_jid=7985187",
-   "posted": "2026-11-18",
-   "score": 40,
-   "fresher": true,
-   "years": 0,
-   "bangalore": false,
-   "skills": [
-    "python",
-    "machine learning",
-    "llm"
-   ],
-   "firstSeen": "2026-11-16",
    "isNew": false
   },
   {
@@ -1217,23 +1163,6 @@
     "typescript",
     "node",
     "aws"
-   ],
-   "firstSeen": "2026-11-16",
-   "isNew": false
-  },
-  {
-   "id": "gh-twilio-8213730",
-   "company": "twilio",
-   "title": "Personalized Support Engineer",
-   "location": "Remote - India",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8213730",
-   "posted": "2026-12-03",
-   "score": 20,
-   "fresher": false,
-   "years": 0,
-   "bangalore": false,
-   "skills": [
-    "rest api"
    ],
    "firstSeen": "2026-11-16",
    "isNew": false
