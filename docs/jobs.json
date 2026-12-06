@@ -1,29 +1,7 @@
 {
- "updated": "2026-12-05T09:40:44.066332+00:00",
+ "updated": "2026-12-06T09:21:52.606884+00:00",
  "count": 69,
  "jobs": [
-  {
-   "id": "gh-affirm-8222697003",
-   "company": "affirm",
-   "title": "Software Engineer I, Backend",
-   "location": "Remote US",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8222697003",
-   "posted": "2026-12-04",
-   "score": 60,
-   "fresher": true,
-   "years": 0,
-   "bangalore": false,
-   "skills": [
-    "python",
-    "sql",
-    "mysql",
-    "kotlin",
-    "aws",
-    "backend"
-   ],
-   "firstSeen": "2026-12-05",
-   "isNew": true
-  },
   {
    "id": "lv-hevodata-6cbbe304-e065-4711-bf3e-756795d2bc2a",
    "company": "hevodata",
@@ -600,7 +578,7 @@
    "title": "Systems Engineer, Tech Foundations (Jira cloud)",
    "location": "Remote - Bangalore, India",
    "url": "https://careers.airbnb.com/positions/8312713?gh_jid=8312713",
-   "posted": "2026-12-03",
+   "posted": "2026-12-05",
    "score": 36,
    "fresher": false,
    "years": 0,
@@ -930,6 +908,28 @@
     "backend"
    ],
    "firstSeen": "2026-11-21",
+   "isNew": false
+  },
+  {
+   "id": "gh-affirm-8222697003",
+   "company": "affirm",
+   "title": "Software Engineer I, Backend",
+   "location": "Remote US",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8222697003",
+   "posted": "2026-12-04",
+   "score": 60,
+   "fresher": true,
+   "years": 0,
+   "bangalore": false,
+   "skills": [
+    "python",
+    "sql",
+    "mysql",
+    "kotlin",
+    "aws",
+    "backend"
+   ],
+   "firstSeen": "2026-12-05",
    "isNew": false
   },
   {
