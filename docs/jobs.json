@@ -1,75 +1,22 @@
 {
- "updated": "2026-12-08T12:16:37.202333+00:00",
- "count": 69,
+ "updated": "2026-12-09T13:26:54.285669+00:00",
+ "count": 66,
  "jobs": [
   {
-   "id": "gh-sigmoid-8936067002",
-   "company": "sigmoid",
-   "title": "DataOps Engineer I ",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://job-boards.greenhouse.io/sigmoid/jobs/8936067002",
-   "posted": "2026-12-08",
-   "score": 39,
+   "id": "gh-gitlab-8970804002",
+   "company": "gitlab",
+   "title": "Quality Assurance Engineer",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970804002",
+   "posted": "2026-12-09",
+   "score": 32,
    "fresher": false,
    "years": 0,
    "bangalore": true,
    "skills": [
-    "python",
-    "aws"
-   ],
-   "firstSeen": "2026-12-08",
-   "isNew": true
-  },
-  {
-   "id": "gh-devrev-6270802004",
-   "company": "devrev",
-   "title": "Solutions Engineer - GSI & Partners",
-   "location": "Mumbai, India",
-   "url": "https://job-boards.greenhouse.io/devrev/jobs/6270802004",
-   "posted": "2026-12-07",
-   "score": 20,
-   "fresher": false,
-   "years": 0,
-   "bangalore": false,
-   "skills": [
-    "machine learning"
-   ],
-   "firstSeen": "2026-12-08",
-   "isNew": true
-  },
-  {
-   "id": "gh-elastic-8462274",
-   "company": "elastic",
-   "title": "Software Engineer, Platform Infrastructure",
-   "location": "India",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8462274&gh_jid=8462274",
-   "posted": "2026-12-08",
-   "score": 18,
-   "fresher": false,
-   "years": 0,
-   "bangalore": false,
-   "skills": [
-    "python",
     "git"
    ],
-   "firstSeen": "2026-12-08",
-   "isNew": true
-  },
-  {
-   "id": "gh-elastic-8457046",
-   "company": "elastic",
-   "title": "Site Reliability Engineer, Platform Infrastructure",
-   "location": "Australia; India",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8457046&gh_jid=8457046",
-   "posted": "2026-12-08",
-   "score": 16,
-   "fresher": false,
-   "years": 0,
-   "bangalore": false,
-   "skills": [
-    "python"
-   ],
-   "firstSeen": "2026-12-08",
+   "firstSeen": "2026-12-09",
    "isNew": true
   },
   {
@@ -292,7 +239,7 @@
    "title": "Demo Engineering Developer",
    "location": "Bengaluru, India",
    "url": "https://www.okta.com/company/careers/opportunity/8377182?gh_jid=8377182",
-   "posted": "2026-12-07",
+   "posted": "2026-12-08",
    "score": 47,
    "fresher": true,
    "years": 0,
@@ -303,24 +250,6 @@
     "aws"
    ],
    "firstSeen": "2026-11-17",
-   "isNew": false
-  },
-  {
-   "id": "gh-elastic-8314336",
-   "company": "elastic",
-   "title": "AI Tool Admin",
-   "location": "Bangalore, India",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8314336&gh_jid=8314336",
-   "posted": "2026-12-05",
-   "score": 45,
-   "fresher": false,
-   "years": 0,
-   "bangalore": true,
-   "skills": [
-    "generative ai",
-    "ai engineer"
-   ],
-   "firstSeen": "2026-11-16",
    "isNew": false
   },
   {
@@ -366,7 +295,7 @@
    "title": "Application Engineer",
    "location": "Bengaluru",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8143980",
-   "posted": "2026-12-03",
+   "posted": "2026-12-08",
    "score": 42,
    "fresher": false,
    "years": 0,
@@ -387,7 +316,7 @@
    "title": "Technical Services Engineer",
    "location": "Bengaluru",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8007613",
-   "posted": "2026-12-03",
+   "posted": "2026-12-08",
    "score": 41,
    "fresher": true,
    "years": 0,
@@ -397,24 +326,6 @@
     "javascript",
     "node",
     "mongodb"
-   ],
-   "firstSeen": "2026-11-16",
-   "isNew": false
-  },
-  {
-   "id": "gh-zscaler-5261002007",
-   "company": "zscaler",
-   "title": "Business Support Analyst (LMS Admin)",
-   "location": "Bangalore, IND",
-   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5261002007",
-   "posted": "2026-11-30",
-   "score": 41,
-   "fresher": true,
-   "years": 0,
-   "bangalore": true,
-   "skills": [
-    "generative ai",
-    "git"
    ],
    "firstSeen": "2026-11-16",
    "isNew": false
@@ -437,21 +348,21 @@
    "isNew": false
   },
   {
-   "id": "gh-gitlab-8730125002",
-   "company": "gitlab",
-   "title": "Release Engineer, Salesforce",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8730125002",
-   "posted": "2026-11-18",
-   "score": 38,
+   "id": "gh-sigmoid-8936067002",
+   "company": "sigmoid",
+   "title": "DataOps Engineer I ",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://job-boards.greenhouse.io/sigmoid/jobs/8936067002",
+   "posted": "2026-12-08",
+   "score": 39,
    "fresher": false,
    "years": 0,
    "bangalore": true,
    "skills": [
     "python",
-    "git"
+    "aws"
    ],
-   "firstSeen": "2026-11-19",
+   "firstSeen": "2026-12-08",
    "isNew": false
   },
   {
@@ -530,7 +441,7 @@
    "title": "AP & Expenses Projects Analyst",
    "location": "Bengaluru, India",
    "url": "https://www.okta.com/company/careers/opportunity/7626222?gh_jid=7626222",
-   "posted": "2026-12-07",
+   "posted": "2026-12-08",
    "score": 36,
    "fresher": false,
    "years": 0,
@@ -724,7 +635,7 @@
    "title": "Real Estate Analyst",
    "location": "Bengaluru; Gurugram",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8094118",
-   "posted": "2026-12-03",
+   "posted": "2026-12-08",
    "score": 28,
    "fresher": true,
    "years": 0,
@@ -916,28 +827,6 @@
     "backend"
    ],
    "firstSeen": "2026-12-05",
-   "isNew": false
-  },
-  {
-   "id": "gh-affirm-8181183003",
-   "company": "affirm",
-   "title": "Software Engineer I, Backend (Continuous Delivery)",
-   "location": "Remote US",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8181183003",
-   "posted": "2026-12-01",
-   "score": 60,
-   "fresher": true,
-   "years": 0,
-   "bangalore": false,
-   "skills": [
-    "python",
-    "sql",
-    "mysql",
-    "kotlin",
-    "aws",
-    "backend"
-   ],
-   "firstSeen": "2026-11-16",
    "isNew": false
   },
   {
@@ -1154,6 +1043,23 @@
    "isNew": false
   },
   {
+   "id": "gh-devrev-6270802004",
+   "company": "devrev",
+   "title": "Solutions Engineer - GSI & Partners",
+   "location": "Mumbai, India",
+   "url": "https://job-boards.greenhouse.io/devrev/jobs/6270802004",
+   "posted": "2026-12-07",
+   "score": 20,
+   "fresher": false,
+   "years": 0,
+   "bangalore": false,
+   "skills": [
+    "machine learning"
+   ],
+   "firstSeen": "2026-12-08",
+   "isNew": false
+  },
+  {
    "id": "ab-Ramp-f90d32c1-7c10-4161-8913-075e1b423697",
    "company": "Ramp",
    "title": "Research Engineer, Agentic Systems",
@@ -1169,6 +1075,24 @@
     "llm"
    ],
    "firstSeen": "2026-11-19",
+   "isNew": false
+  },
+  {
+   "id": "gh-elastic-8462274",
+   "company": "elastic",
+   "title": "Software Engineer, Platform Infrastructure",
+   "location": "India",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8462274&gh_jid=8462274",
+   "posted": "2026-12-08",
+   "score": 18,
+   "fresher": false,
+   "years": 0,
+   "bangalore": false,
+   "skills": [
+    "python",
+    "git"
+   ],
+   "firstSeen": "2026-12-08",
    "isNew": false
   },
   {
@@ -1224,6 +1148,23 @@
     "git"
    ],
    "firstSeen": "2026-11-16",
+   "isNew": false
+  },
+  {
+   "id": "gh-elastic-8457046",
+   "company": "elastic",
+   "title": "Site Reliability Engineer, Platform Infrastructure",
+   "location": "Australia; India",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8457046&gh_jid=8457046",
+   "posted": "2026-12-08",
+   "score": 16,
+   "fresher": false,
+   "years": 0,
+   "bangalore": false,
+   "skills": [
+    "python"
+   ],
+   "firstSeen": "2026-12-08",
    "isNew": false
   },
   {
