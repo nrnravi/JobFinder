@@ -1,22 +1,26 @@
 {
- "updated": "2026-12-09T13:26:54.285669+00:00",
- "count": 66,
+ "updated": "2026-12-10T15:53:26.859083+00:00",
+ "count": 63,
  "jobs": [
   {
-   "id": "gh-gitlab-8970804002",
-   "company": "gitlab",
-   "title": "Quality Assurance Engineer",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970804002",
-   "posted": "2026-12-09",
-   "score": 32,
+   "id": "gh-mongodb-8333589",
+   "company": "mongodb",
+   "title": "Application engineer",
+   "location": "Bengaluru",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8333589",
+   "posted": "2026-12-10",
+   "score": 42,
    "fresher": false,
    "years": 0,
    "bangalore": true,
    "skills": [
+    "python",
+    "sql",
+    "mongodb",
+    "genai",
     "git"
    ],
-   "firstSeen": "2026-12-09",
+   "firstSeen": "2026-12-10",
    "isNew": true
   },
   {
@@ -277,7 +281,7 @@
    "title": "MLOps Engineer - Platform",
    "location": "Bangalore, India",
    "url": "https://www.entrupy.com/careers/apply/?gh_jid=4701158007",
-   "posted": "2026-12-01",
+   "posted": "2026-12-10",
    "score": 42,
    "fresher": false,
    "years": 0,
@@ -290,21 +294,19 @@
    "isNew": false
   },
   {
-   "id": "gh-mongodb-8143980",
-   "company": "mongodb",
-   "title": "Application Engineer",
-   "location": "Bengaluru",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8143980",
-   "posted": "2026-12-08",
-   "score": 42,
+   "id": "gh-databricks-8829029002",
+   "company": "databricks",
+   "title": "Software Engineer (Infrastructure)",
+   "location": "Bengaluru, India",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002",
+   "posted": "2026-12-10",
+   "score": 41,
    "fresher": false,
    "years": 0,
    "bangalore": true,
    "skills": [
     "python",
-    "sql",
-    "mongodb",
-    "genai",
+    "aws",
     "git"
    ],
    "firstSeen": "2026-11-16",
@@ -453,24 +455,6 @@
    "isNew": false
   },
   {
-   "id": "gh-gitlab-8890971002",
-   "company": "gitlab",
-   "title": "Intermediate Backend Engineer , Security Factory",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8890971002",
-   "posted": "2026-11-06",
-   "score": 36,
-   "fresher": false,
-   "years": 0,
-   "bangalore": true,
-   "skills": [
-    "git",
-    "backend"
-   ],
-   "firstSeen": "2026-11-16",
-   "isNew": false
-  },
-  {
    "id": "gh-gitlab-8916232002",
    "company": "gitlab",
    "title": "Software Engineer, Delivery : Release",
@@ -494,7 +478,7 @@
    "title": "Systems Engineer, Tech Foundations (Jira cloud)",
    "location": "Remote - Bangalore, India",
    "url": "https://careers.airbnb.com/positions/8312713?gh_jid=8312713",
-   "posted": "2026-12-07",
+   "posted": "2026-12-09",
    "score": 36,
    "fresher": false,
    "years": 0,
@@ -556,6 +540,23 @@
     "node"
    ],
    "firstSeen": "2026-11-16",
+   "isNew": false
+  },
+  {
+   "id": "gh-gitlab-8970804002",
+   "company": "gitlab",
+   "title": "Quality Assurance Engineer",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970804002",
+   "posted": "2026-12-09",
+   "score": 32,
+   "fresher": false,
+   "years": 0,
+   "bangalore": true,
+   "skills": [
+    "git"
+   ],
+   "firstSeen": "2026-12-09",
    "isNew": false
   },
   {
@@ -740,28 +741,6 @@
     "git"
    ],
    "firstSeen": "2026-11-17",
-   "isNew": false
-  },
-  {
-   "id": "gh-affirm-8017340003",
-   "company": "affirm",
-   "title": "Software Engineer I, Fullstack (Search)",
-   "location": "Remote US",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8017340003",
-   "posted": "2026-12-01",
-   "score": 69,
-   "fresher": true,
-   "years": 0,
-   "bangalore": false,
-   "skills": [
-    "python",
-    "javascript",
-    "typescript",
-    "kotlin",
-    "fullstack",
-    "backend"
-   ],
-   "firstSeen": "2026-11-16",
    "isNew": false
   },
   {
@@ -1078,24 +1057,6 @@
    "isNew": false
   },
   {
-   "id": "gh-elastic-8462274",
-   "company": "elastic",
-   "title": "Software Engineer, Platform Infrastructure",
-   "location": "India",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8462274&gh_jid=8462274",
-   "posted": "2026-12-08",
-   "score": 18,
-   "fresher": false,
-   "years": 0,
-   "bangalore": false,
-   "skills": [
-    "python",
-    "git"
-   ],
-   "firstSeen": "2026-12-08",
-   "isNew": false
-  },
-  {
    "id": "gh-yugabyte-4727959006",
    "company": "yugabyte",
    "title": "Developer Advocate",
@@ -1148,23 +1109,6 @@
     "git"
    ],
    "firstSeen": "2026-11-16",
-   "isNew": false
-  },
-  {
-   "id": "gh-elastic-8457046",
-   "company": "elastic",
-   "title": "Site Reliability Engineer, Platform Infrastructure",
-   "location": "Australia; India",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8457046&gh_jid=8457046",
-   "posted": "2026-12-08",
-   "score": 16,
-   "fresher": false,
-   "years": 0,
-   "bangalore": false,
-   "skills": [
-    "python"
-   ],
-   "firstSeen": "2026-12-08",
    "isNew": false
   },
   {
