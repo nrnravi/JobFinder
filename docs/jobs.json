@@ -1,26 +1,65 @@
 {
- "updated": "2026-12-10T15:53:26.859083+00:00",
- "count": 63,
+ "updated": "2026-12-11T16:59:51.698423+00:00",
+ "count": 64,
  "jobs": [
   {
-   "id": "gh-mongodb-8333589",
-   "company": "mongodb",
-   "title": "Application engineer",
+   "id": "lv-fampay-8b4517b2-b038-4f57-b7ef-d2cc8ee588f7",
+   "company": "fampay",
+   "title": "QA Engineer- 1",
    "location": "Bengaluru",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8333589",
-   "posted": "2026-12-10",
-   "score": 42,
+   "url": "https://jobs.lever.co/fampay/8b4517b2-b038-4f57-b7ef-d2cc8ee588f7",
+   "posted": "2026-01-14",
+   "score": 25,
    "fresher": false,
    "years": 0,
    "bangalore": true,
    "skills": [
-    "python",
-    "sql",
-    "mongodb",
-    "genai",
-    "git"
+    "android"
    ],
-   "firstSeen": "2026-12-10",
+   "firstSeen": "2026-12-11",
+   "isNew": true
+  },
+  {
+   "id": "gh-databricks-8878949002",
+   "company": "databricks",
+   "title": "Evergreen - AI Engineer, AI FDE",
+   "location": "Mumbai, India",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002",
+   "posted": "2026-12-11",
+   "score": 66,
+   "fresher": true,
+   "years": 0,
+   "bangalore": false,
+   "skills": [
+    "sql",
+    "machine learning",
+    "pytorch",
+    "scikit",
+    "genai",
+    "llm",
+    "ai engineer",
+    "pandas"
+   ],
+   "firstSeen": "2026-12-11",
+   "isNew": true
+  },
+  {
+   "id": "gh-databricks-8876613002",
+   "company": "databricks",
+   "title": "Forward Deployed Engineer (FDE) ",
+   "location": "Remote - India",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8876613002",
+   "posted": "2026-12-11",
+   "score": 29,
+   "fresher": false,
+   "years": 0,
+   "bangalore": false,
+   "skills": [
+    "python",
+    "javascript",
+    "typescript"
+   ],
+   "firstSeen": "2026-12-11",
    "isNew": true
   },
   {
@@ -242,8 +281,8 @@
    "company": "okta",
    "title": "Demo Engineering Developer",
    "location": "Bengaluru, India",
-   "url": "https://www.okta.com/company/careers/opportunity/8377182?gh_jid=8377182",
-   "posted": "2026-12-08",
+   "url": "https://www.okta.com/company/careers/job-listing/8377182?gh_jid=8377182",
+   "posted": "2026-12-11",
    "score": 47,
    "fresher": true,
    "years": 0,
@@ -291,6 +330,27 @@
     "computer vision"
    ],
    "firstSeen": "2026-12-01",
+   "isNew": false
+  },
+  {
+   "id": "gh-mongodb-8333589",
+   "company": "mongodb",
+   "title": "Application engineer",
+   "location": "Bengaluru",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8333589",
+   "posted": "2026-12-10",
+   "score": 42,
+   "fresher": false,
+   "years": 0,
+   "bangalore": true,
+   "skills": [
+    "python",
+    "sql",
+    "mongodb",
+    "genai",
+    "git"
+   ],
+   "firstSeen": "2026-12-10",
    "isNew": false
   },
   {
@@ -442,8 +502,8 @@
    "company": "okta",
    "title": "AP & Expenses Projects Analyst",
    "location": "Bengaluru, India",
-   "url": "https://www.okta.com/company/careers/opportunity/7626222?gh_jid=7626222",
-   "posted": "2026-12-08",
+   "url": "https://www.okta.com/company/careers/job-listing/7626222?gh_jid=7626222",
+   "posted": "2026-12-11",
    "score": 36,
    "fresher": false,
    "years": 0,
@@ -741,49 +801,6 @@
     "git"
    ],
    "firstSeen": "2026-11-17",
-   "isNew": false
-  },
-  {
-   "id": "gh-affirm-8221921003",
-   "company": "affirm",
-   "title": "Software Engineer I, Fullstack (Disputes Platform)",
-   "location": "Remote US",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8221921003",
-   "posted": "2026-12-01",
-   "score": 68,
-   "fresher": true,
-   "years": 0,
-   "bangalore": false,
-   "skills": [
-    "python",
-    "react",
-    "kotlin",
-    "fullstack",
-    "backend"
-   ],
-   "firstSeen": "2026-12-02",
-   "isNew": false
-  },
-  {
-   "id": "gh-affirm-8201469003",
-   "company": "affirm",
-   "title": "Software Engineer I, Backend (Streaming Infra)",
-   "location": "Remote US",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8201469003",
-   "posted": "2026-12-01",
-   "score": 65,
-   "fresher": true,
-   "years": 0,
-   "bangalore": false,
-   "skills": [
-    "python",
-    "sql",
-    "mysql",
-    "kotlin",
-    "aws",
-    "backend"
-   ],
-   "firstSeen": "2026-11-21",
    "isNew": false
   },
   {
