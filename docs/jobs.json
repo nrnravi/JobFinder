@@ -1,67 +1,7 @@
 {
- "updated": "2026-12-11T16:59:51.698423+00:00",
+ "updated": "2026-12-12T15:58:56.499709+00:00",
  "count": 64,
  "jobs": [
-  {
-   "id": "lv-fampay-8b4517b2-b038-4f57-b7ef-d2cc8ee588f7",
-   "company": "fampay",
-   "title": "QA Engineer- 1",
-   "location": "Bengaluru",
-   "url": "https://jobs.lever.co/fampay/8b4517b2-b038-4f57-b7ef-d2cc8ee588f7",
-   "posted": "2026-01-14",
-   "score": 25,
-   "fresher": false,
-   "years": 0,
-   "bangalore": true,
-   "skills": [
-    "android"
-   ],
-   "firstSeen": "2026-12-11",
-   "isNew": true
-  },
-  {
-   "id": "gh-databricks-8878949002",
-   "company": "databricks",
-   "title": "Evergreen - AI Engineer, AI FDE",
-   "location": "Mumbai, India",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002",
-   "posted": "2026-12-11",
-   "score": 66,
-   "fresher": true,
-   "years": 0,
-   "bangalore": false,
-   "skills": [
-    "sql",
-    "machine learning",
-    "pytorch",
-    "scikit",
-    "genai",
-    "llm",
-    "ai engineer",
-    "pandas"
-   ],
-   "firstSeen": "2026-12-11",
-   "isNew": true
-  },
-  {
-   "id": "gh-databricks-8876613002",
-   "company": "databricks",
-   "title": "Forward Deployed Engineer (FDE) ",
-   "location": "Remote - India",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8876613002",
-   "posted": "2026-12-11",
-   "score": 29,
-   "fresher": false,
-   "years": 0,
-   "bangalore": false,
-   "skills": [
-    "python",
-    "javascript",
-    "typescript"
-   ],
-   "firstSeen": "2026-12-11",
-   "isNew": true
-  },
   {
    "id": "lv-hevodata-6cbbe304-e065-4711-bf3e-756795d2bc2a",
    "company": "hevodata",
@@ -281,7 +221,7 @@
    "company": "okta",
    "title": "Demo Engineering Developer",
    "location": "Bengaluru, India",
-   "url": "https://www.okta.com/company/careers/job-listing/8377182?gh_jid=8377182",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8377182",
    "posted": "2026-12-11",
    "score": 47,
    "fresher": true,
@@ -502,7 +442,7 @@
    "company": "okta",
    "title": "AP & Expenses Projects Analyst",
    "location": "Bengaluru, India",
-   "url": "https://www.okta.com/company/careers/job-listing/7626222?gh_jid=7626222",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7626222",
    "posted": "2026-12-11",
    "score": 36,
    "fresher": false,
@@ -770,6 +710,23 @@
    "isNew": false
   },
   {
+   "id": "lv-fampay-8b4517b2-b038-4f57-b7ef-d2cc8ee588f7",
+   "company": "fampay",
+   "title": "QA Engineer- 1",
+   "location": "Bengaluru",
+   "url": "https://jobs.lever.co/fampay/8b4517b2-b038-4f57-b7ef-d2cc8ee588f7",
+   "posted": "2026-01-14",
+   "score": 25,
+   "fresher": false,
+   "years": 0,
+   "bangalore": true,
+   "skills": [
+    "android"
+   ],
+   "firstSeen": "2026-12-11",
+   "isNew": false
+  },
+  {
    "id": "gh-zscaler-5263563007",
    "company": "zscaler",
    "title": "Escalation Engineer",
@@ -801,6 +758,30 @@
     "git"
    ],
    "firstSeen": "2026-11-17",
+   "isNew": false
+  },
+  {
+   "id": "gh-databricks-8878949002",
+   "company": "databricks",
+   "title": "Evergreen - AI Engineer, AI FDE",
+   "location": "Mumbai, India",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002",
+   "posted": "2026-12-11",
+   "score": 66,
+   "fresher": true,
+   "years": 0,
+   "bangalore": false,
+   "skills": [
+    "sql",
+    "machine learning",
+    "pytorch",
+    "scikit",
+    "genai",
+    "llm",
+    "ai engineer",
+    "pandas"
+   ],
+   "firstSeen": "2026-12-11",
    "isNew": false
   },
   {
@@ -923,6 +904,25 @@
     "backend"
    ],
    "firstSeen": "2026-11-16",
+   "isNew": false
+  },
+  {
+   "id": "gh-databricks-8876613002",
+   "company": "databricks",
+   "title": "Forward Deployed Engineer (FDE) ",
+   "location": "Remote - India",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8876613002",
+   "posted": "2026-12-11",
+   "score": 29,
+   "fresher": false,
+   "years": 0,
+   "bangalore": false,
+   "skills": [
+    "python",
+    "javascript",
+    "typescript"
+   ],
+   "firstSeen": "2026-12-11",
    "isNew": false
   },
   {
