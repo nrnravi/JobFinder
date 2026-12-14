@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-13T14:54:31.773476+00:00",
- "count": 64,
+ "updated": "2026-12-14T16:14:58.123237+00:00",
+ "count": 66,
  "jobs": [
+  {
+   "id": "gh-databricks-8878948002",
+   "company": "databricks",
+   "title": "AI Engineer, AI FDE",
+   "location": "Bengaluru, India",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002",
+   "posted": "2026-12-14",
+   "score": 82,
+   "fresher": true,
+   "years": 0,
+   "bangalore": true,
+   "skills": [
+    "sql",
+    "machine learning",
+    "pytorch",
+    "scikit",
+    "genai",
+    "llm",
+    "ai engineer",
+    "pandas"
+   ],
+   "firstSeen": "2026-12-14",
+   "isNew": true
+  },
+  {
+   "id": "gh-figma-6281612004",
+   "company": "figma",
+   "title": "Technical Support Engineer, Plugin & Apps (Bengaluru, India)",
+   "location": "Bengaluru, India",
+   "url": "https://boards.greenhouse.io/figma/jobs/6281612004?gh_jid=6281612004",
+   "posted": "2026-12-14",
+   "score": 30,
+   "fresher": false,
+   "years": 0,
+   "bangalore": true,
+   "skills": [],
+   "firstSeen": "2026-12-14",
+   "isNew": true
+  },
+  {
+   "id": "lv-zeta-d7608271-a46f-4783-b5a9-05737398d320",
+   "company": "zeta",
+   "title": "Technical Support Engineer I/II",
+   "location": "Hyderabad/Bangalore",
+   "url": "https://jobs.lever.co/zeta/d7608271-a46f-4783-b5a9-05737398d320",
+   "posted": "2026-11-19",
+   "score": 26,
+   "fresher": false,
+   "years": 0,
+   "bangalore": true,
+   "skills": [
+    "git"
+   ],
+   "firstSeen": "2026-12-14",
+   "isNew": true
+  },
   {
    "id": "lv-hevodata-6cbbe304-e065-4711-bf3e-756795d2bc2a",
    "company": "hevodata",
@@ -260,7 +316,7 @@
    "title": "MLOps Engineer - Platform",
    "location": "Bangalore, India",
    "url": "https://www.entrupy.com/careers/apply/?gh_jid=4701158007",
-   "posted": "2026-12-10",
+   "posted": "2026-12-14",
    "score": 42,
    "fresher": false,
    "years": 0,
@@ -766,7 +822,7 @@
    "title": "Evergreen - AI Engineer, AI FDE",
    "location": "Mumbai, India",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002",
-   "posted": "2026-12-11",
+   "posted": "2026-12-13",
    "score": 66,
    "fresher": true,
    "years": 0,
@@ -923,26 +979,6 @@
     "typescript"
    ],
    "firstSeen": "2026-12-11",
-   "isNew": false
-  },
-  {
-   "id": "ab-Snowflake-1af751fb-d53e-43b0-a3bc-6fcc4004cafb",
-   "company": "Snowflake",
-   "title": "Data Engineer",
-   "location": "IN-Pune",
-   "url": "https://jobs.ashbyhq.com/snowflake/1af751fb-d53e-43b0-a3bc-6fcc4004cafb",
-   "posted": "2026-11-23",
-   "score": 28,
-   "fresher": true,
-   "years": 0,
-   "bangalore": false,
-   "skills": [
-    "python",
-    "sql",
-    "llm",
-    "aws"
-   ],
-   "firstSeen": "2026-11-16",
    "isNew": false
   },
   {
