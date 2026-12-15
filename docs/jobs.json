@@ -1,7 +1,45 @@
 {
- "updated": "2026-12-14T16:14:58.123237+00:00",
- "count": 66,
+ "updated": "2026-12-15T20:48:37.319253+00:00",
+ "count": 65,
  "jobs": [
+  {
+   "id": "gh-dropbox-8415561",
+   "company": "dropbox",
+   "title": "Backend Product Software Engineer, Product Trust",
+   "location": "Remote - US: Select locations",
+   "url": "https://jobs.dropbox.com/listing/8415561?gh_jid=8415561",
+   "posted": "2026-12-15",
+   "score": 18,
+   "fresher": false,
+   "years": 0,
+   "bangalore": false,
+   "skills": [
+    "machine learning",
+    "git",
+    "backend"
+   ],
+   "firstSeen": "2026-12-15",
+   "isNew": true
+  },
+  {
+   "id": "lv-hevodata-6cbbe304-e065-4711-bf3e-756795d2bc2a",
+   "company": "hevodata",
+   "title": "SDE I",
+   "location": "Bangalore, India",
+   "url": "https://jobs.lever.co/hevodata/6cbbe304-e065-4711-bf3e-756795d2bc2a",
+   "posted": "2026-07-27",
+   "score": 90,
+   "fresher": true,
+   "years": 0,
+   "bangalore": true,
+   "skills": [
+    "python",
+    "typescript",
+    "rest api"
+   ],
+   "firstSeen": "2026-11-16",
+   "isNew": false
+  },
   {
    "id": "gh-databricks-8878948002",
    "company": "databricks",
@@ -24,57 +62,6 @@
     "pandas"
    ],
    "firstSeen": "2026-12-14",
-   "isNew": true
-  },
-  {
-   "id": "gh-figma-6281612004",
-   "company": "figma",
-   "title": "Technical Support Engineer, Plugin & Apps (Bengaluru, India)",
-   "location": "Bengaluru, India",
-   "url": "https://boards.greenhouse.io/figma/jobs/6281612004?gh_jid=6281612004",
-   "posted": "2026-12-14",
-   "score": 30,
-   "fresher": false,
-   "years": 0,
-   "bangalore": true,
-   "skills": [],
-   "firstSeen": "2026-12-14",
-   "isNew": true
-  },
-  {
-   "id": "lv-zeta-d7608271-a46f-4783-b5a9-05737398d320",
-   "company": "zeta",
-   "title": "Technical Support Engineer I/II",
-   "location": "Hyderabad/Bangalore",
-   "url": "https://jobs.lever.co/zeta/d7608271-a46f-4783-b5a9-05737398d320",
-   "posted": "2026-11-19",
-   "score": 26,
-   "fresher": false,
-   "years": 0,
-   "bangalore": true,
-   "skills": [
-    "git"
-   ],
-   "firstSeen": "2026-12-14",
-   "isNew": true
-  },
-  {
-   "id": "lv-hevodata-6cbbe304-e065-4711-bf3e-756795d2bc2a",
-   "company": "hevodata",
-   "title": "SDE I",
-   "location": "Bangalore, India",
-   "url": "https://jobs.lever.co/hevodata/6cbbe304-e065-4711-bf3e-756795d2bc2a",
-   "posted": "2026-07-27",
-   "score": 90,
-   "fresher": true,
-   "years": 0,
-   "bangalore": true,
-   "skills": [
-    "python",
-    "typescript",
-    "rest api"
-   ],
-   "firstSeen": "2026-11-16",
    "isNew": false
   },
   {
@@ -638,7 +625,7 @@
    "title": "Production Engineer (SRE/Dev - Python)",
    "location": "Bangalore, IND",
    "url": "https://job-boards.greenhouse.io/zscaler/jobs/5271559007",
-   "posted": "2026-11-30",
+   "posted": "2026-12-14",
    "score": 31,
    "fresher": false,
    "years": 0,
@@ -709,7 +696,7 @@
    "title": "Escalation Engineer - ZTB",
    "location": "Bangalore, IND",
    "url": "https://job-boards.greenhouse.io/zscaler/jobs/5085027007",
-   "posted": "2026-11-30",
+   "posted": "2026-12-14",
    "score": 27,
    "fresher": true,
    "years": 0,
@@ -718,6 +705,23 @@
     "git"
    ],
    "firstSeen": "2026-11-19",
+   "isNew": false
+  },
+  {
+   "id": "lv-zeta-d7608271-a46f-4783-b5a9-05737398d320",
+   "company": "zeta",
+   "title": "Technical Support Engineer I/II",
+   "location": "Hyderabad/Bangalore",
+   "url": "https://jobs.lever.co/zeta/d7608271-a46f-4783-b5a9-05737398d320",
+   "posted": "2026-11-19",
+   "score": 26,
+   "fresher": false,
+   "years": 0,
+   "bangalore": true,
+   "skills": [
+    "git"
+   ],
+   "firstSeen": "2026-12-14",
    "isNew": false
   },
   {
@@ -788,7 +792,7 @@
    "title": "Escalation Engineer",
    "location": "Bangalore, IND",
    "url": "https://job-boards.greenhouse.io/zscaler/jobs/5263563007",
-   "posted": "2026-11-30",
+   "posted": "2026-12-14",
    "score": 22,
    "fresher": false,
    "years": 0,
@@ -805,7 +809,7 @@
    "title": "Escalation Engineer - ZIA/ZPA",
    "location": "Bangalore, IND; Mohali, IND",
    "url": "https://job-boards.greenhouse.io/zscaler/jobs/5123489007",
-   "posted": "2026-11-30",
+   "posted": "2026-12-14",
    "score": 22,
    "fresher": false,
    "years": 0,
@@ -1040,21 +1044,6 @@
    "isNew": false
   },
   {
-   "id": "ab-leap-e5eb1aaf-c9bd-4e18-8bb6-44b28c920364",
-   "company": "leap",
-   "title": "RCM Analyst",
-   "location": "Remote, US (excluding AK, CA, CO, NY, WA)",
-   "url": "https://jobs.ashbyhq.com/leap/e5eb1aaf-c9bd-4e18-8bb6-44b28c920364",
-   "posted": "2026-10-17",
-   "score": 21,
-   "fresher": true,
-   "years": 2,
-   "bangalore": false,
-   "skills": [],
-   "firstSeen": "2026-11-16",
-   "isNew": false
-  },
-  {
    "id": "ab-vanta-0ccbb65f-f675-410a-ae54-1d34575f228a",
    "company": "vanta",
    "title": "Software Engineer, Integrations Platform, Vanta For Government (V4G)",
@@ -1115,7 +1104,7 @@
    "title": "Developer Advocate",
    "location": "Remote, US",
    "url": "https://job-boards.greenhouse.io/yugabyte/jobs/4727959006",
-   "posted": "2026-12-02",
+   "posted": "2026-12-14",
    "score": 18,
    "fresher": false,
    "years": 0,
