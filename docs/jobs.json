@@ -1,24 +1,25 @@
 {
- "updated": "2026-12-15T20:48:37.319253+00:00",
- "count": 65,
+ "updated": "2026-12-16T12:48:42.373270+00:00",
+ "count": 58,
  "jobs": [
   {
-   "id": "gh-dropbox-8415561",
-   "company": "dropbox",
-   "title": "Backend Product Software Engineer, Product Trust",
-   "location": "Remote - US: Select locations",
-   "url": "https://jobs.dropbox.com/listing/8415561?gh_jid=8415561",
-   "posted": "2026-12-15",
-   "score": 18,
+   "id": "ab-Snowflake-41d2a8ca-5bcc-4e83-9076-f5cf7473da67",
+   "company": "Snowflake",
+   "title": "Cloud DevOps Engineer",
+   "location": "IN-Pune",
+   "url": "https://jobs.ashbyhq.com/snowflake/41d2a8ca-5bcc-4e83-9076-f5cf7473da67",
+   "posted": "2026-12-16",
+   "score": 19,
    "fresher": false,
    "years": 0,
    "bangalore": false,
    "skills": [
-    "machine learning",
-    "git",
-    "backend"
+    "python",
+    "rest api",
+    "aws",
+    "git"
    ],
-   "firstSeen": "2026-12-15",
+   "firstSeen": "2026-12-16",
    "isNew": true
   },
   {
@@ -92,7 +93,7 @@
    "title": "Software Engineer, New Grad",
    "location": "Bangalore",
    "url": "https://stripe.com/jobs/search?gh_jid=8130876",
-   "posted": "2026-12-06",
+   "posted": "2026-12-15",
    "score": 75,
    "fresher": true,
    "years": 0,
@@ -164,28 +165,9 @@
    "isNew": false
   },
   {
-   "id": "gh-hackerrank-8281055",
-   "company": "hackerrank",
-   "title": "AI Researcher Intern",
-   "location": "Onsite in Bangalore",
-   "url": "https://job-boards.greenhouse.io/hackerrank/jobs/8281055",
-   "posted": "2026-11-11",
-   "score": 56,
-   "fresher": true,
-   "years": 0,
-   "bangalore": true,
-   "skills": [
-    "machine learning",
-    "pytorch",
-    "deep learning"
-   ],
-   "firstSeen": "2026-11-16",
-   "isNew": false
-  },
-  {
    "id": "lv-hevodata-ac91f4b5-76a8-45a3-bed2-41859dc64d17",
    "company": "hevodata",
-   "title": "Customer Data engineer",
+   "title": "Solutions Engineer",
    "location": "Bangalore, India",
    "url": "https://jobs.lever.co/hevodata/ac91f4b5-76a8-45a3-bed2-41859dc64d17",
    "posted": "2026-11-26",
@@ -199,45 +181,6 @@
     "aws"
    ],
    "firstSeen": "2026-11-26",
-   "isNew": false
-  },
-  {
-   "id": "lv-hevodata-ee02ca24-94ec-415b-ab36-7dec4d62099b",
-   "company": "hevodata",
-   "title": "Solutions Engineer",
-   "location": "Bangalore, India",
-   "url": "https://jobs.lever.co/hevodata/ee02ca24-94ec-415b-ab36-7dec4d62099b",
-   "posted": "2026-05-18",
-   "score": 54,
-   "fresher": true,
-   "years": 2,
-   "bangalore": true,
-   "skills": [
-    "sql",
-    "mysql",
-    "aws"
-   ],
-   "firstSeen": "2026-11-16",
-   "isNew": false
-  },
-  {
-   "id": "gh-hackerrank-8273522",
-   "company": "hackerrank",
-   "title": "Deep Learning Research Engineer",
-   "location": "Hybrid in Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/hackerrank/jobs/8273522",
-   "posted": "2026-11-12",
-   "score": 53,
-   "fresher": false,
-   "years": 0,
-   "bangalore": true,
-   "skills": [
-    "machine learning",
-    "pytorch",
-    "llm",
-    "deep learning"
-   ],
-   "firstSeen": "2026-11-16",
    "isNew": false
   },
   {
@@ -342,7 +285,7 @@
    "title": "Software Engineer (Infrastructure)",
    "location": "Bengaluru, India",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002",
-   "posted": "2026-12-10",
+   "posted": "2026-12-15",
    "score": 41,
    "fresher": false,
    "years": 0,
@@ -435,7 +378,7 @@
    "title": "Software Engineer, Financial Business Insights",
    "location": "Bengaluru, India",
    "url": "https://stripe.com/jobs/search?gh_jid=7543868",
-   "posted": "2026-11-19",
+   "posted": "2026-12-15",
    "score": 37,
    "fresher": true,
    "years": 0,
@@ -498,24 +441,6 @@
    "isNew": false
   },
   {
-   "id": "gh-gitlab-8916232002",
-   "company": "gitlab",
-   "title": "Software Engineer, Delivery : Release",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8916232002",
-   "posted": "2026-11-06",
-   "score": 36,
-   "fresher": false,
-   "years": 0,
-   "bangalore": true,
-   "skills": [
-    "git",
-    "backend"
-   ],
-   "firstSeen": "2026-11-16",
-   "isNew": false
-  },
-  {
    "id": "gh-airbnb-8312713",
    "company": "airbnb",
    "title": "Systems Engineer, Tech Foundations (Jira cloud)",
@@ -547,24 +472,6 @@
     "llm"
    ],
    "firstSeen": "2026-11-17",
-   "isNew": false
-  },
-  {
-   "id": "gh-stripe-8324207",
-   "company": "stripe",
-   "title": "Processing Cost Analyst",
-   "location": "IN-Bengaluru",
-   "url": "https://stripe.com/jobs/search?gh_jid=8324207",
-   "posted": "2026-11-19",
-   "score": 34,
-   "fresher": true,
-   "years": 0,
-   "bangalore": true,
-   "skills": [
-    "python",
-    "sql"
-   ],
-   "firstSeen": "2026-11-16",
    "isNew": false
   },
   {
@@ -608,7 +515,7 @@
    "title": "Software Engineer, Core Technology",
    "location": "Bangalore",
    "url": "https://stripe.com/jobs/search?gh_jid=7618977",
-   "posted": "2026-11-19",
+   "posted": "2026-12-15",
    "score": 31,
    "fresher": true,
    "years": 0,
@@ -644,7 +551,7 @@
    "title": "Software Engineer, Payin",
    "location": "Bengaluru",
    "url": "https://stripe.com/jobs/search?gh_jid=8185012",
-   "posted": "2026-11-19",
+   "posted": "2026-12-15",
    "score": 29,
    "fresher": true,
    "years": 0,
@@ -730,7 +637,7 @@
    "title": "Accounting Analyst",
    "location": "Bengaluru",
    "url": "https://stripe.com/jobs/search?gh_jid=8401662",
-   "posted": "2026-11-24",
+   "posted": "2026-12-15",
    "score": 25,
    "fresher": true,
    "years": 0,
@@ -745,7 +652,7 @@
    "title": "Accounts Payable Analyst",
    "location": "Bengaluru",
    "url": "https://stripe.com/jobs/search?gh_jid=8411217",
-   "posted": "2026-11-24",
+   "posted": "2026-12-15",
    "score": 25,
    "fresher": true,
    "years": 0,
@@ -760,30 +667,13 @@
    "title": "AR Analyst",
    "location": "Bangalore",
    "url": "https://stripe.com/jobs/search?gh_jid=8247127",
-   "posted": "2026-11-19",
+   "posted": "2026-12-15",
    "score": 25,
    "fresher": true,
    "years": 0,
    "bangalore": true,
    "skills": [],
    "firstSeen": "2026-11-16",
-   "isNew": false
-  },
-  {
-   "id": "lv-fampay-8b4517b2-b038-4f57-b7ef-d2cc8ee588f7",
-   "company": "fampay",
-   "title": "QA Engineer- 1",
-   "location": "Bengaluru",
-   "url": "https://jobs.lever.co/fampay/8b4517b2-b038-4f57-b7ef-d2cc8ee588f7",
-   "posted": "2026-01-14",
-   "score": 25,
-   "fresher": false,
-   "years": 0,
-   "bangalore": true,
-   "skills": [
-    "android"
-   ],
-   "firstSeen": "2026-12-11",
    "isNew": false
   },
   {
@@ -872,7 +762,7 @@
    "title": "Technical Solutions Engineer",
    "location": "Remote - US",
    "url": "https://stripe.com/jobs/search?gh_jid=7917880",
-   "posted": "2026-11-19",
+   "posted": "2026-12-15",
    "score": 43,
    "fresher": true,
    "years": 0,
@@ -945,25 +835,6 @@
     "frontend"
    ],
    "firstSeen": "2026-11-26",
-   "isNew": false
-  },
-  {
-   "id": "ab-notion-79c18580-c927-456c-9d5f-72efbc6c43cb",
-   "company": "notion",
-   "title": "Forward Deployed Engineer, India",
-   "location": "Hyderabad, India",
-   "url": "https://jobs.ashbyhq.com/notion/79c18580-c927-456c-9d5f-72efbc6c43cb",
-   "posted": "2026-09-15",
-   "score": 32,
-   "fresher": true,
-   "years": 0,
-   "bangalore": false,
-   "skills": [
-    "python",
-    "sql",
-    "backend"
-   ],
-   "firstSeen": "2026-11-16",
    "isNew": false
   },
   {
@@ -1099,22 +970,22 @@
    "isNew": false
   },
   {
-   "id": "gh-yugabyte-4727959006",
-   "company": "yugabyte",
-   "title": "Developer Advocate",
-   "location": "Remote, US",
-   "url": "https://job-boards.greenhouse.io/yugabyte/jobs/4727959006",
-   "posted": "2026-12-14",
+   "id": "gh-dropbox-8415561",
+   "company": "dropbox",
+   "title": "Backend Product Software Engineer, Product Trust",
+   "location": "Remote - US: Select locations",
+   "url": "https://jobs.dropbox.com/listing/8415561?gh_jid=8415561",
+   "posted": "2026-12-15",
    "score": 18,
    "fresher": false,
    "years": 0,
    "bangalore": false,
    "skills": [
-    "sql",
-    "ai engineer",
-    "git"
+    "machine learning",
+    "git",
+    "backend"
    ],
-   "firstSeen": "2026-11-20",
+   "firstSeen": "2026-12-15",
    "isNew": false
   },
   {
