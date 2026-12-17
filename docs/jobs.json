@@ -1,27 +1,7 @@
 {
- "updated": "2026-12-16T12:48:42.373270+00:00",
- "count": 58,
+ "updated": "2026-12-17T07:40:40.268960+00:00",
+ "count": 57,
  "jobs": [
-  {
-   "id": "ab-Snowflake-41d2a8ca-5bcc-4e83-9076-f5cf7473da67",
-   "company": "Snowflake",
-   "title": "Cloud DevOps Engineer",
-   "location": "IN-Pune",
-   "url": "https://jobs.ashbyhq.com/snowflake/41d2a8ca-5bcc-4e83-9076-f5cf7473da67",
-   "posted": "2026-12-16",
-   "score": 19,
-   "fresher": false,
-   "years": 0,
-   "bangalore": false,
-   "skills": [
-    "python",
-    "rest api",
-    "aws",
-    "git"
-   ],
-   "firstSeen": "2026-12-16",
-   "isNew": true
-  },
   {
    "id": "lv-hevodata-6cbbe304-e065-4711-bf3e-756795d2bc2a",
    "company": "hevodata",
@@ -181,6 +161,26 @@
     "aws"
    ],
    "firstSeen": "2026-11-26",
+   "isNew": false
+  },
+  {
+   "id": "gh-hackerrank-8273522",
+   "company": "hackerrank",
+   "title": "Deep Learning Research Engineer",
+   "location": "Hybrid in Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/hackerrank/jobs/8273522",
+   "posted": "2026-12-17",
+   "score": 53,
+   "fresher": false,
+   "years": 0,
+   "bangalore": true,
+   "skills": [
+    "machine learning",
+    "pytorch",
+    "llm",
+    "deep learning"
+   ],
+   "firstSeen": "2026-11-16",
    "isNew": false
   },
   {
@@ -910,26 +910,6 @@
     "sql",
     "machine learning",
     "git"
-   ],
-   "firstSeen": "2026-11-16",
-   "isNew": false
-  },
-  {
-   "id": "ab-vanta-0ccbb65f-f675-410a-ae54-1d34575f228a",
-   "company": "vanta",
-   "title": "Software Engineer, Integrations Platform, Vanta For Government (V4G)",
-   "location": "Remote U.S.",
-   "url": "https://jobs.ashbyhq.com/vanta/0ccbb65f-f675-410a-ae54-1d34575f228a",
-   "posted": "2026-08-26",
-   "score": 21,
-   "fresher": false,
-   "years": 0,
-   "bangalore": false,
-   "skills": [
-    "react",
-    "typescript",
-    "node",
-    "aws"
    ],
    "firstSeen": "2026-11-16",
    "isNew": false
