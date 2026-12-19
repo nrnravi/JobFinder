@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-18T07:03:13.709204+00:00",
- "count": 57,
+ "updated": "2026-12-19T06:50:31.902532+00:00",
+ "count": 56,
  "jobs": [
+  {
+   "id": "lv-paytm-a1579930-8f2d-4046-bc7c-067a97ca8d11",
+   "company": "paytm",
+   "title": "Product Management - AI Product",
+   "location": "Noida, Uttar Pradesh",
+   "url": "https://jobs.lever.co/paytm/a1579930-8f2d-4046-bc7c-067a97ca8d11",
+   "posted": "2026-12-18",
+   "score": 18,
+   "fresher": true,
+   "years": 0,
+   "bangalore": false,
+   "skills": [
+    "llm",
+    "git"
+   ],
+   "firstSeen": "2026-12-19",
+   "isNew": true
+  },
   {
    "id": "lv-hevodata-6cbbe304-e065-4711-bf3e-756795d2bc2a",
    "company": "hevodata",
@@ -80,25 +98,6 @@
    "bangalore": true,
    "skills": [],
    "firstSeen": "2026-11-19",
-   "isNew": false
-  },
-  {
-   "id": "lv-hevodata-993a3ed3-3014-432f-b0f4-28d300d58d9a",
-   "company": "hevodata",
-   "title": "Associate Software Development Engineer (SDE) Intern",
-   "location": "Bangalore, India",
-   "url": "https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a",
-   "posted": "2026-09-21",
-   "score": 75,
-   "fresher": true,
-   "years": 0,
-   "bangalore": true,
-   "skills": [
-    "python",
-    "typescript",
-    "rest api"
-   ],
-   "firstSeen": "2026-11-16",
    "isNew": false
   },
   {
@@ -227,7 +226,7 @@
    "title": "Threat Research Engineer",
    "location": "Bangalore, India",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8867649002",
-   "posted": "2026-12-03",
+   "posted": "2026-12-18",
    "score": 45,
    "fresher": false,
    "years": 0,
@@ -395,7 +394,7 @@
    "title": "Enterprise Applications Developer, Enterprise AI",
    "location": "Bangalore, India",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8940982002",
-   "posted": "2026-12-01",
+   "posted": "2026-12-18",
    "score": 37,
    "fresher": true,
    "years": 0,
@@ -498,7 +497,7 @@
    "title": "Quality Assurance Engineer",
    "location": "Bangalore, India",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970804002",
-   "posted": "2026-12-09",
+   "posted": "2026-12-18",
    "score": 32,
    "fresher": false,
    "years": 0,
@@ -659,21 +658,6 @@
    "bangalore": true,
    "skills": [],
    "firstSeen": "2026-11-25",
-   "isNew": false
-  },
-  {
-   "id": "gh-stripe-8247127",
-   "company": "stripe",
-   "title": "AR Analyst",
-   "location": "Bangalore",
-   "url": "https://stripe.com/jobs/search?gh_jid=8247127",
-   "posted": "2026-12-15",
-   "score": 25,
-   "fresher": true,
-   "years": 0,
-   "bangalore": true,
-   "skills": [],
-   "firstSeen": "2026-11-16",
    "isNew": false
   },
   {
@@ -955,7 +939,7 @@
    "title": "Backend Product Software Engineer, Product Trust",
    "location": "Remote - US: Select locations",
    "url": "https://jobs.dropbox.com/listing/8415561?gh_jid=8415561",
-   "posted": "2026-12-15",
+   "posted": "2026-12-18",
    "score": 18,
    "fresher": false,
    "years": 0,
