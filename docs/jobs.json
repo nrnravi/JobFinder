@@ -1,25 +1,7 @@
 {
- "updated": "2026-12-19T06:50:31.902532+00:00",
+ "updated": "2026-12-20T06:57:33.272336+00:00",
  "count": 56,
  "jobs": [
-  {
-   "id": "lv-paytm-a1579930-8f2d-4046-bc7c-067a97ca8d11",
-   "company": "paytm",
-   "title": "Product Management - AI Product",
-   "location": "Noida, Uttar Pradesh",
-   "url": "https://jobs.lever.co/paytm/a1579930-8f2d-4046-bc7c-067a97ca8d11",
-   "posted": "2026-12-18",
-   "score": 18,
-   "fresher": true,
-   "years": 0,
-   "bangalore": false,
-   "skills": [
-    "llm",
-    "git"
-   ],
-   "firstSeen": "2026-12-19",
-   "isNew": true
-  },
   {
    "id": "lv-hevodata-6cbbe304-e065-4711-bf3e-756795d2bc2a",
    "company": "hevodata",
@@ -950,6 +932,24 @@
     "backend"
    ],
    "firstSeen": "2026-12-15",
+   "isNew": false
+  },
+  {
+   "id": "lv-paytm-a1579930-8f2d-4046-bc7c-067a97ca8d11",
+   "company": "paytm",
+   "title": "Product Management - AI Product",
+   "location": "Noida, Uttar Pradesh",
+   "url": "https://jobs.lever.co/paytm/a1579930-8f2d-4046-bc7c-067a97ca8d11",
+   "posted": "2026-12-18",
+   "score": 18,
+   "fresher": true,
+   "years": 0,
+   "bangalore": false,
+   "skills": [
+    "llm",
+    "git"
+   ],
+   "firstSeen": "2026-12-19",
    "isNew": false
   },
   {
