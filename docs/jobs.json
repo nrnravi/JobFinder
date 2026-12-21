@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T06:57:33.272336+00:00",
- "count": 56,
+ "updated": "2026-12-21T07:45:25.648257+00:00",
+ "count": 54,
  "jobs": [
   {
    "id": "lv-hevodata-6cbbe304-e065-4711-bf3e-756795d2bc2a",
@@ -65,21 +65,6 @@
     "git"
    ],
    "firstSeen": "2026-11-16",
-   "isNew": false
-  },
-  {
-   "id": "gh-stripe-8130876",
-   "company": "stripe",
-   "title": "Software Engineer, New Grad",
-   "location": "Bangalore",
-   "url": "https://stripe.com/jobs/search?gh_jid=8130876",
-   "posted": "2026-12-15",
-   "score": 75,
-   "fresher": true,
-   "years": 0,
-   "bangalore": true,
-   "skills": [],
-   "firstSeen": "2026-11-19",
    "isNew": false
   },
   {
@@ -418,21 +403,6 @@
    "skills": [
     "python"
    ],
-   "firstSeen": "2026-11-16",
-   "isNew": false
-  },
-  {
-   "id": "gh-airbnb-8312713",
-   "company": "airbnb",
-   "title": "Systems Engineer, Tech Foundations (Jira cloud)",
-   "location": "Remote - Bangalore, India",
-   "url": "https://careers.airbnb.com/positions/8312713?gh_jid=8312713",
-   "posted": "2026-12-09",
-   "score": 36,
-   "fresher": false,
-   "years": 0,
-   "bangalore": true,
-   "skills": [],
    "firstSeen": "2026-11-16",
    "isNew": false
   },
