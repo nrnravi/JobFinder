@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T07:45:25.648257+00:00",
- "count": 54,
+ "updated": "2026-12-22T07:51:42.673146+00:00",
+ "count": 53,
  "jobs": [
   {
    "id": "lv-hevodata-6cbbe304-e065-4711-bf3e-756795d2bc2a",
@@ -193,7 +193,7 @@
    "title": "Threat Research Engineer",
    "location": "Bangalore, India",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8867649002",
-   "posted": "2026-12-18",
+   "posted": "2026-12-21",
    "score": 45,
    "fresher": false,
    "years": 0,
@@ -251,7 +251,7 @@
    "title": "Software Engineer (Infrastructure)",
    "location": "Bengaluru, India",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002",
-   "posted": "2026-12-15",
+   "posted": "2026-12-21",
    "score": 41,
    "fresher": false,
    "years": 0,
@@ -361,7 +361,7 @@
    "title": "Enterprise Applications Developer, Enterprise AI",
    "location": "Bangalore, India",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8940982002",
-   "posted": "2026-12-18",
+   "posted": "2026-12-21",
    "score": 37,
    "fresher": true,
    "years": 0,
@@ -449,7 +449,7 @@
    "title": "Quality Assurance Engineer",
    "location": "Bangalore, India",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970804002",
-   "posted": "2026-12-18",
+   "posted": "2026-12-21",
    "score": 32,
    "fresher": false,
    "years": 0,
@@ -994,24 +994,6 @@
     "aws"
    ],
    "firstSeen": "2026-11-20",
-   "isNew": false
-  },
-  {
-   "id": "ab-Snowflake-70b760c0-4daa-464b-8375-2d7512a583fe",
-   "company": "Snowflake",
-   "title": "Solution Engineer",
-   "location": "US-DE-Remote",
-   "url": "https://jobs.ashbyhq.com/snowflake/70b760c0-4daa-464b-8375-2d7512a583fe",
-   "posted": "2026-11-03",
-   "score": 15,
-   "fresher": false,
-   "years": 0,
-   "bangalore": false,
-   "skills": [
-    "python",
-    "sql"
-   ],
-   "firstSeen": "2026-11-16",
    "isNew": false
   }
  ]
