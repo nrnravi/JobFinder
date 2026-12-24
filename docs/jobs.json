@@ -1,44 +1,7 @@
 {
- "updated": "2026-12-23T07:43:48.460164+00:00",
+ "updated": "2026-12-24T07:47:01.356561+00:00",
  "count": 50,
  "jobs": [
-  {
-   "id": "lv-fampay-d092c2d9-334c-454d-a11e-131369b9446e",
-   "company": "fampay",
-   "title": "GRC Analyst",
-   "location": "Bengaluru",
-   "url": "https://jobs.lever.co/fampay/d092c2d9-334c-454d-a11e-131369b9446e",
-   "posted": "2026-12-23",
-   "score": 45,
-   "fresher": true,
-   "years": 2,
-   "bangalore": true,
-   "skills": [
-    "aws",
-    "git"
-   ],
-   "firstSeen": "2026-12-23",
-   "isNew": true
-  },
-  {
-   "id": "gh-affirm-7808667003",
-   "company": "affirm",
-   "title": "Analyst",
-   "location": "Remote US",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/7808667003",
-   "posted": "2026-12-22",
-   "score": 45,
-   "fresher": true,
-   "years": 1,
-   "bangalore": false,
-   "skills": [
-    "python",
-    "sql",
-    "machine learning"
-   ],
-   "firstSeen": "2026-12-23",
-   "isNew": true
-  },
   {
    "id": "lv-hevodata-6cbbe304-e065-4711-bf3e-756795d2bc2a",
    "company": "hevodata",
@@ -223,6 +186,24 @@
    "isNew": false
   },
   {
+   "id": "lv-fampay-d092c2d9-334c-454d-a11e-131369b9446e",
+   "company": "fampay",
+   "title": "GRC Analyst",
+   "location": "Bengaluru",
+   "url": "https://jobs.lever.co/fampay/d092c2d9-334c-454d-a11e-131369b9446e",
+   "posted": "2026-12-23",
+   "score": 45,
+   "fresher": true,
+   "years": 2,
+   "bangalore": true,
+   "skills": [
+    "aws",
+    "git"
+   ],
+   "firstSeen": "2026-12-23",
+   "isNew": false
+  },
+  {
    "id": "gh-entrupy-4701158007",
    "company": "entrupy",
    "title": "MLOps Engineer - Platform",
@@ -404,6 +385,24 @@
    "isNew": false
   },
   {
+   "id": "gh-gitlab-8916232002",
+   "company": "gitlab",
+   "title": "Software Engineer, Delivery : Release",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8916232002",
+   "posted": "2026-12-23",
+   "score": 36,
+   "fresher": false,
+   "years": 0,
+   "bangalore": true,
+   "skills": [
+    "git",
+    "backend"
+   ],
+   "firstSeen": "2026-11-16",
+   "isNew": false
+  },
+  {
    "id": "ab-Snowflake-a276eb40-644b-4384-9d9a-bae1c263baa6",
    "company": "Snowflake",
    "title": "Forward Deployed Engineer, Frontier Engineering",
@@ -455,23 +454,6 @@
     "git"
    ],
    "firstSeen": "2026-12-09",
-   "isNew": false
-  },
-  {
-   "id": "gh-stripe-7618977",
-   "company": "stripe",
-   "title": "Software Engineer, Core Technology",
-   "location": "Bangalore",
-   "url": "https://stripe.com/jobs/search?gh_jid=7618977",
-   "posted": "2026-12-15",
-   "score": 31,
-   "fresher": true,
-   "years": 0,
-   "bangalore": true,
-   "skills": [
-    "machine learning"
-   ],
-   "firstSeen": "2026-11-16",
    "isNew": false
   },
   {
@@ -673,6 +655,25 @@
    "isNew": false
   },
   {
+   "id": "gh-affirm-7808667003",
+   "company": "affirm",
+   "title": "Analyst",
+   "location": "Remote US",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/7808667003",
+   "posted": "2026-12-22",
+   "score": 45,
+   "fresher": true,
+   "years": 1,
+   "bangalore": false,
+   "skills": [
+    "python",
+    "sql",
+    "machine learning"
+   ],
+   "firstSeen": "2026-12-23",
+   "isNew": false
+  },
+  {
    "id": "gh-stripe-7917880",
    "company": "stripe",
    "title": "Technical Solutions Engineer",
@@ -751,6 +752,25 @@
     "frontend"
    ],
    "firstSeen": "2026-11-26",
+   "isNew": false
+  },
+  {
+   "id": "gh-databricks-8876613002",
+   "company": "databricks",
+   "title": "Forward Deployed Engineer (FDE) ",
+   "location": "Remote - India",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8876613002",
+   "posted": "2026-12-24",
+   "score": 29,
+   "fresher": false,
+   "years": 0,
+   "bangalore": false,
+   "skills": [
+    "python",
+    "javascript",
+    "typescript"
+   ],
+   "firstSeen": "2026-12-11",
    "isNew": false
   },
   {
@@ -844,24 +864,6 @@
     "backend"
    ],
    "firstSeen": "2026-12-15",
-   "isNew": false
-  },
-  {
-   "id": "lv-paytm-a1579930-8f2d-4046-bc7c-067a97ca8d11",
-   "company": "paytm",
-   "title": "Product Management - AI Product",
-   "location": "Noida, Uttar Pradesh",
-   "url": "https://jobs.lever.co/paytm/a1579930-8f2d-4046-bc7c-067a97ca8d11",
-   "posted": "2026-12-18",
-   "score": 18,
-   "fresher": true,
-   "years": 0,
-   "bangalore": false,
-   "skills": [
-    "llm",
-    "git"
-   ],
-   "firstSeen": "2026-12-19",
    "isNew": false
   },
   {
