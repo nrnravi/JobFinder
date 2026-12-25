@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T07:47:01.356561+00:00",
- "count": 50,
+ "updated": "2026-12-25T07:58:27.168875+00:00",
+ "count": 49,
  "jobs": [
   {
    "id": "lv-hevodata-6cbbe304-e065-4711-bf3e-756795d2bc2a",
@@ -652,25 +652,6 @@
     "backend"
    ],
    "firstSeen": "2026-12-05",
-   "isNew": false
-  },
-  {
-   "id": "gh-affirm-7808667003",
-   "company": "affirm",
-   "title": "Analyst",
-   "location": "Remote US",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/7808667003",
-   "posted": "2026-12-22",
-   "score": 45,
-   "fresher": true,
-   "years": 1,
-   "bangalore": false,
-   "skills": [
-    "python",
-    "sql",
-    "machine learning"
-   ],
-   "firstSeen": "2026-12-23",
    "isNew": false
   },
   {
