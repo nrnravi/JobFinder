@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T07:42:57.241348+00:00",
- "count": 49,
+ "updated": "2026-12-27T07:40:23.023323+00:00",
+ "count": 47,
  "jobs": [
   {
    "id": "lv-hevodata-6cbbe304-e065-4711-bf3e-756795d2bc2a",
@@ -19,30 +19,6 @@
     "rest api"
    ],
    "firstSeen": "2026-11-16",
-   "isNew": false
-  },
-  {
-   "id": "gh-databricks-8878948002",
-   "company": "databricks",
-   "title": "AI Engineer, AI FDE",
-   "location": "Bengaluru, India",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002",
-   "posted": "2026-12-14",
-   "score": 82,
-   "fresher": true,
-   "years": 0,
-   "bangalore": true,
-   "skills": [
-    "sql",
-    "machine learning",
-    "pytorch",
-    "scikit",
-    "genai",
-    "llm",
-    "ai engineer",
-    "pandas"
-   ],
-   "firstSeen": "2026-12-14",
    "isNew": false
   },
   {
@@ -606,30 +582,6 @@
     "git"
    ],
    "firstSeen": "2026-11-17",
-   "isNew": false
-  },
-  {
-   "id": "gh-databricks-8878949002",
-   "company": "databricks",
-   "title": "Evergreen - AI Engineer, AI FDE",
-   "location": "Mumbai, India",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002",
-   "posted": "2026-12-13",
-   "score": 66,
-   "fresher": true,
-   "years": 0,
-   "bangalore": false,
-   "skills": [
-    "sql",
-    "machine learning",
-    "pytorch",
-    "scikit",
-    "genai",
-    "llm",
-    "ai engineer",
-    "pandas"
-   ],
-   "firstSeen": "2026-12-11",
    "isNew": false
   },
   {
