@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-27T07:40:23.023323+00:00",
- "count": 47,
+ "updated": "2026-12-28T08:42:54.588068+00:00",
+ "count": 46,
  "jobs": [
+  {
+   "id": "lv-mindtickle-6a259094-d468-4a1c-8102-f62dba03adfb",
+   "company": "mindtickle",
+   "title": "Software Development Engineer -Intern",
+   "location": "Pune, Maharashtra",
+   "url": "https://jobs.lever.co/mindtickle/6a259094-d468-4a1c-8102-f62dba03adfb",
+   "posted": "2026-12-20",
+   "score": 54,
+   "fresher": true,
+   "years": 0,
+   "bangalore": false,
+   "skills": [
+    "python",
+    "node",
+    "sql",
+    "mysql",
+    "mongodb",
+    "llm",
+    "aws",
+    "git"
+   ],
+   "firstSeen": "2026-12-28",
+   "isNew": true
+  },
   {
    "id": "lv-hevodata-6cbbe304-e065-4711-bf3e-756795d2bc2a",
    "company": "hevodata",
@@ -38,28 +62,6 @@
     "pytorch",
     "computer vision",
     "opencv",
-    "git"
-   ],
-   "firstSeen": "2026-11-16",
-   "isNew": false
-  },
-  {
-   "id": "gh-netradyne-4729961005",
-   "company": "netradyne",
-   "title": "Database Engineer",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.netradyne.com/company/careers?gh_jid=4729961005",
-   "posted": "2026-12-03",
-   "score": 68,
-   "fresher": true,
-   "years": 2,
-   "bangalore": true,
-   "skills": [
-    "python",
-    "sql",
-    "mongodb",
-    "computer vision",
-    "aws",
     "git"
    ],
    "firstSeen": "2026-11-16",
@@ -543,21 +545,6 @@
    "title": "Accounting Analyst",
    "location": "Bengaluru",
    "url": "https://stripe.com/jobs/search?gh_jid=8401662",
-   "posted": "2026-12-15",
-   "score": 25,
-   "fresher": true,
-   "years": 0,
-   "bangalore": true,
-   "skills": [],
-   "firstSeen": "2026-11-25",
-   "isNew": false
-  },
-  {
-   "id": "gh-stripe-8411217",
-   "company": "stripe",
-   "title": "Accounts Payable Analyst",
-   "location": "Bengaluru",
-   "url": "https://stripe.com/jobs/search?gh_jid=8411217",
    "posted": "2026-12-15",
    "score": 25,
    "fresher": true,
