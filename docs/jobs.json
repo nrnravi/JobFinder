@@ -1,29 +1,25 @@
 {
- "updated": "2026-12-28T08:42:54.588068+00:00",
- "count": 46,
+ "updated": "2026-12-29T08:44:56.039788+00:00",
+ "count": 45,
  "jobs": [
   {
-   "id": "lv-mindtickle-6a259094-d468-4a1c-8102-f62dba03adfb",
-   "company": "mindtickle",
-   "title": "Software Development Engineer -Intern",
-   "location": "Pune, Maharashtra",
-   "url": "https://jobs.lever.co/mindtickle/6a259094-d468-4a1c-8102-f62dba03adfb",
-   "posted": "2026-12-20",
-   "score": 54,
-   "fresher": true,
+   "id": "ab-Sarvam-ea60e03a-dc05-4fe3-818e-f94f98404e19",
+   "company": "Sarvam",
+   "title": "Full Stack Engineer, Kivi",
+   "location": "Bengaluru",
+   "url": "https://jobs.ashbyhq.com/sarvam/ea60e03a-dc05-4fe3-818e-f94f98404e19",
+   "posted": "2026-12-28",
+   "score": 38,
+   "fresher": false,
    "years": 0,
-   "bangalore": false,
+   "bangalore": true,
    "skills": [
-    "python",
-    "node",
     "sql",
-    "mysql",
-    "mongodb",
-    "llm",
-    "aws",
-    "git"
+    "android",
+    "full stack",
+    "backend"
    ],
-   "firstSeen": "2026-12-28",
+   "firstSeen": "2026-12-29",
    "isNew": true
   },
   {
@@ -397,24 +393,6 @@
     "llm"
    ],
    "firstSeen": "2026-11-17",
-   "isNew": false
-  },
-  {
-   "id": "ab-Sarvam-fcb15601-6440-41f7-aa79-b9992057a4b2",
-   "company": "Sarvam",
-   "title": "Platform Engineer, AI Infrastructure",
-   "location": "Bengaluru",
-   "url": "https://jobs.ashbyhq.com/sarvam/fcb15601-6440-41f7-aa79-b9992057a4b2",
-   "posted": "2026-06-29",
-   "score": 34,
-   "fresher": true,
-   "years": 0,
-   "bangalore": true,
-   "skills": [
-    "python",
-    "node"
-   ],
-   "firstSeen": "2026-11-16",
    "isNew": false
   },
   {
