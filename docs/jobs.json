@@ -1,26 +1,7 @@
 {
- "updated": "2026-12-30T08:25:59.482421+00:00",
- "count": 46,
+ "updated": "2026-12-31T08:28:35.578173+00:00",
+ "count": 44,
  "jobs": [
-  {
-   "id": "gh-zscaler-5321995007",
-   "company": "zscaler",
-   "title": "Implementation Engineer, SecOps (Exposure Management)",
-   "location": "Bangalore, IND",
-   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5321995007",
-   "posted": "2026-12-30",
-   "score": 31,
-   "fresher": false,
-   "years": 0,
-   "bangalore": true,
-   "skills": [
-    "python",
-    "sql",
-    "git"
-   ],
-   "firstSeen": "2026-12-30",
-   "isNew": true
-  },
   {
    "id": "lv-hevodata-6cbbe304-e065-4711-bf3e-756795d2bc2a",
    "company": "hevodata",
@@ -99,25 +80,6 @@
     "deep learning"
    ],
    "firstSeen": "2026-11-16",
-   "isNew": false
-  },
-  {
-   "id": "lv-hevodata-4eccaf98-ba19-42ea-b040-e0976d4dadfe",
-   "company": "hevodata",
-   "title": "Associate SDE",
-   "location": "Bangalore, India",
-   "url": "https://jobs.lever.co/hevodata/4eccaf98-ba19-42ea-b040-e0976d4dadfe",
-   "posted": "2026-11-18",
-   "score": 48,
-   "fresher": true,
-   "years": 0,
-   "bangalore": true,
-   "skills": [
-    "python",
-    "typescript",
-    "rest api"
-   ],
-   "firstSeen": "2026-11-18",
    "isNew": false
   },
   {
@@ -432,6 +394,25 @@
    "isNew": false
   },
   {
+   "id": "gh-zscaler-5321995007",
+   "company": "zscaler",
+   "title": "Implementation Engineer, SecOps (Exposure Management)",
+   "location": "Bangalore, IND",
+   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5321995007",
+   "posted": "2026-12-30",
+   "score": 31,
+   "fresher": false,
+   "years": 0,
+   "bangalore": true,
+   "skills": [
+    "python",
+    "sql",
+    "git"
+   ],
+   "firstSeen": "2026-12-30",
+   "isNew": false
+  },
+  {
    "id": "gh-zscaler-5271559007",
    "company": "zscaler",
    "title": "Production Engineer (SRE/Dev - Python)",
@@ -610,25 +591,6 @@
     "llm"
    ],
    "firstSeen": "2026-11-19",
-   "isNew": false
-  },
-  {
-   "id": "ab-Snowflake-88a70f56-834d-44d4-add8-e36b739e5495",
-   "company": "Snowflake",
-   "title": "Incident Response Engineer (West Coast)",
-   "location": "US-CA-Bay Area-Remote",
-   "url": "https://jobs.ashbyhq.com/snowflake/88a70f56-834d-44d4-add8-e36b739e5495",
-   "posted": "2026-10-16",
-   "score": 37,
-   "fresher": true,
-   "years": 2,
-   "bangalore": false,
-   "skills": [
-    "python",
-    "llm",
-    "aws"
-   ],
-   "firstSeen": "2026-11-16",
    "isNew": false
   },
   {
